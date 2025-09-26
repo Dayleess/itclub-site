@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Club — O'quv markaz</title>
+  <meta name="description" content="IT Club — amaliy loyihalar bilan zamonaviy IT kurslari: Frontend, Backend, Mobile, UI/UX, Data Science. Onlayn va oflayn guruhlar, mentorlik va ishga yo'naltirish." />
+  <meta name="keywords" content="IT kurslar, dasturlash kursi, frontend kursi, backend kursi, flutter, UI UX, data science, it club" />
+  <meta name="author" content="IT Club">
+  <link rel="canonical" href="https://example.com/">
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="IT Club — O'quv markaz" />
+  <meta property="og:description" content="Onlayn va oflayn IT kurslari: Frontend, Backend, Mobile, UI/UX, Data Science. Amaliy loyihalar, mentorlik, ishga yo'naltirish." />
+  <meta property="og:image" content="/assets/og-image.jpg" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "IT Club",
+    "url": "https://example.com",
+    "logo": "https://example.com/assets/logo.png",
+    "sameAs": ["https://t.me/yourchannel","https://instagram.com/yourprofile"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ko'changiz, 10",
+      "addressLocality": "Shahar",
+      "addressRegion": "Viloyat",
+      "postalCode": "100000",
+      "addressCountry": "UZ"
+    },
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+998901234567",
+      "contactType": "customer service",
+      "areaServed": "UZ"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <img src="./logo.png" alt="IT Club logo">
+        <div>
+          <div class="brand">IT Club</div>
+          <div class="small muted">Zamonaviy IT ta'lim markazi</div>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-label="Menyuni ochish" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+      <nav>
+        <a href="#about" onclick="document.querySelector('nav').classList.remove('open')">Biz haqimizda</a>
+        <a href="#courses" onclick="document.querySelector('nav').classList.remove('open')">Kurslar</a>
+        <a href="#instructors" onclick="document.querySelector('nav').classList.remove('open')">Ustozlar</a>
+        <a href="#contact" onclick="document.querySelector('nav').classList.remove('open')">Bog'lanish</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Amaliy loyihalar bilan IT ga kirib keling</h1>
+        <p class="muted">Frontend, Backend, Mobile, UI/UX, Data Science. Onlayn va oflayn guruhlar, mentorlik va ishga yo'naltirish.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Ro'yxatdan o'tish</a>
+          <a class="btn secondary" href="#courses">Kurslarni ko'rish</a>
+        </div>
+        <div style="margin-top:14px;color:var(--muted)">
+          <strong>Telefon:</strong> +998 90 123 45 67 &nbsp; • &nbsp; <strong>Manzil:</strong> Ko'changiz, 10, Shahar
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT + HIGHLIGHTS GRID -->
+  <section id="about" style="margin-top:40px">
+      <div class="grid">
+        <div class="card">
+          <h2>Biz haqimizda</h2>
+          <p class="muted">IT Club — 2024 yildan beri faoliyat yurituvchi o'quv markazi. Maqsadimiz — talabalarni ishga tayyor, amaliy ko'nikmalarga ega qilish. Kurslar nazariyadan ko'ra ko'proq amaliyotga yo'naltirilgan.</p>
+          <ul class="muted" style="margin-top:12px;padding-left:18px">
+            <li>Amaliy loyihalar orqali portfolio</li>
+            <li>Mentorlik va CV/Interview tayyorlash</li>
+            <li>Hammasi aniq va izoh bilan</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Afzalliklar</h2>
+          <div class="muted" style="display:flex;flex-direction:column;gap:8px">
+            <div>✔️ Amaliy yo'nalish</div>
+            <div>✔️ Ishga yo'naltirish</div>
+            <div>✔️ Moslashuvchan jadval (tong/kech)</div>
+            <div>✔️ Mentorlar bilan 1:1 maslahat</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Qanday boshlash mumkin?</h2>
+          <div class="muted">Ro'yxatdan o'tish uchun formani to'ldiring yoki telefon orqali bog'laning.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+  <section id="courses" style="margin-top:40px">
+      <h2>Kurslar</h2>
+      <div class="courses" style="margin-top:12px">
+        <div class="course">
+          <h3>Frontend Developer</h3>
+          <p class="muted">HTML, CSS, JavaScript, React, Redux. Amaliy portfolio loyihasi.</p>
+          <div class="price">Davomiylik: 8 oy • Narx(oylik): 400,000 so'm </div>
+        </div>
+
+        <div class="course">
+          <h3>Backend Developer</h3>
+          <p class="muted">Node.js, Express, Python, Django, REST API, Databases. Real loyihalar bilan.</p>
+          <div class="price">Davomiylik: 9 oy • Narx(oylik): 400,000 so'm</div>
+        </div>
+
+        <div class="course">
+          <h3>Data Science (Boshlang'ich)</h3>
+          <p class="muted">Computer 0 dan, word, excel, power point, canva</p>
+          <div class="price">Davomiylik: 2 oy • Narx(oylik): 300,000 so'm</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Instructors -->
+  <section id="instructors" style="margin-top:40px">
+      <h2>Ustozlar</h2>
+      <div class="instructors" style="margin-top:12px">
+        <div class="inst card">
+          <img src="/assets/teacher1.jpg" alt="Ali Akbarov">
+          <div>
+            <strong>Jaloliddin</strong>
+            <div class="muted">Frontend mentor — 1.5 yil tajriba</div>
+          </div>
+        </div>
+
+        <div class="inst card">
+          <img src="/assets/teacher2.jpg" alt="Nilufar Sobirova">
+          <div>
+            <strong>Nilufar Sobirova</strong>
+            <div class="muted">Backend va Data Engineer — 2 yil tajriba</div>
+          </div>
+        </div>
+
+        <div class="inst card">
+          <img src="/assets/teacher3.jpg" alt="Javlon Rasulov">
+          <div>
+            <strong>Javlon Rasulov</strong>
+            <div class="muted">Mobile developer va mentor</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2>Tez-tez so'raladigan savollar</h2>
+      <div style="margin-top:12px">
+        <div class="faq-item">
+          <div class="faq-q">Sertifikat beriladimi? <span class="muted">+</span></div>
+          <div class="faq-a">Ha, kursni muvaffaqiyatli yakunlagan talabalarimizga sertifikat beriladi.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Onlayn variant bormi? <span class="muted">+</span></div>
+          <div class="faq-a">Ha, barcha kurslarimiz onlayn tarzda ham o'tiladi (Zoom/Google Meet).</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">To'lov qanday bo'ladi? <span class="muted">+</span></div>
+          <div class="faq-a">Bank kartasi, naqd yoki to'lovni bo'lib to'lash imkoniyati mavjud — bu bo'limni ofisimizda muhokama qilamiz.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Bog'lanish va Ro'yxatdan o'tish</h2>
+      <div class="contact-grid" style="margin-top:12px">
+        <div>
+          <form id="contactForm">
+            <label for="name">Ismingiz</label>
+            <input id="name" name="name" type="text" placeholder="To'liq ismingiz" required>
+
+            <label for="phone">Telefon</label>
+            <input id="phone" name="phone" type="tel" placeholder="+998 90 123 45 67" required>
+
+            <label for="email">Email (ixtiyoriy)</label>
+            <input id="email" name="email" type="email" placeholder="email@example.com">
+
+            <label for="course">Qaysi kurs?</label>
+            <select id="course" name="course">
+              <option value="">— Kurs tanlang —</option>
+              <option value="frontend">Frontend</option>
+              <option value="backend">Backend</option>
+              <option value="mobile">Mobile (Flutter)</option>
+              <option value="uiux">UI/UX</option>
+              <option value="data">Data Science</option>
+            </select>
+
+            <label for="message">Qisqacha izoh (ixtiyoriy)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Siz haqingizda yoki savolingiz"></textarea>
+
+            <button type="submit" class="btn">Ro'yxatdan o'tish</button>
+            <p id="formStatus" class="small muted" style="margin-top:10px"></p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Biz bilan bog'laning</h3>
+          <p class="muted"><strong>Telefon:</strong> +998 90 520 50 59</p>
+          <p class="muted"><strong>Email:</strong> hello@itclub.example</p>
+          <p class="muted"><strong>Manzil:</strong> Ko'changiz, 10, Shahar</p>
+          <p class="muted">Ijtimoiy: <a href="https://t.me/Ego_Dayleess" style="color:var(--accent)">Telegram</a> • <a href="#" style="color:var(--accent)">Instagram</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small muted">© IT Club 2025. Barcha huquqlar himoyalangan.</div>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
